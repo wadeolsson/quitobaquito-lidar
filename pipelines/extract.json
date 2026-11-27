@@ -1,0 +1,20 @@
+[
+  {
+    "type": "readers.ept",
+    "filename": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/AZ_OrganPipeCactusNM_1_2020/ept.json",
+    "bounds": "([-12603325.097553767,-12577731.572541801],[3748245.808382534,3758439.1558200074])",
+    "resolution": 2.0,
+    "requests": 4,
+    "ignore_unreadable": true
+  },
+  {
+    "type": "filters.reprojection",
+    "in_srs": "EPSG:3857",
+    "out_srs": "EPSG:32612"
+  },
+  {
+    "type": "writers.las",
+    "compression": "laszip",
+    "filename": "../data/raw/quitobaquito_points.laz"
+  }
+]

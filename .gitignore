@@ -1,0 +1,4 @@
+# LiDAR data and derived rasters. Everything here is reproducible from the
+# pipelines in pipelines/ and the AOI in the README, and it runs to ~570 MB.
+data/
+.DS_Store
